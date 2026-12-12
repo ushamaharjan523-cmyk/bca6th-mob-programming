@@ -16,6 +16,7 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        //Log.d(TAG, "onCreate: Called");
         
         try {
             setContentView(R.layout.activity_main);
@@ -26,6 +27,15 @@ public class MainActivity extends AppCompatActivity {
                 btnSeeProjects.setOnClickListener(v -> {
                     // Explicit Intent to launch AddExpenseActivity (Lab 2)
                     Intent intent = new Intent(MainActivity.this, AddExpenseActivity.class);
+                    startActivity(intent);
+                });
+            }
+            //start lab work activity
+            Button btnStartLab = findViewById(R.id.btnStartLab);
+            if (btnStartLab != null) {
+                btnStartLab.setOnClickListener(v -> {
+                    // Explicit Intent to launch AddExpenseActivity (Lab 2)
+                    Intent intent = new Intent(MainActivity.this,labwork.class);
                     startActivity(intent);
                 });
             }
